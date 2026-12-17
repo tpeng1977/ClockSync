@@ -75,8 +75,8 @@ ClockSync/
 │   └── linux/clocksync.desktop        # Linux 桌面入口
 ├── android/                  # Kotlin 原生 App（Gradle 8.7 / AGP 8.5 / SDK 34）
 │   └── app/src/main/
-│       ├── java/com/example/ntpclock/MainActivity.kt   # 界面与补偿逻辑
-│       ├── java/com/example/ntpclock/NtpClient.kt      # SNTP 客户端
+│       ├── java/com/tpeng/clocksync/MainActivity.kt   # 界面与补偿逻辑
+│       ├── java/com/tpeng/clocksync/NtpClient.kt      # SNTP 客户端
 │       └── res/…             # 布局、双语文案、自适应图标
 ├── docs/                     # 截图
 ├── LICENSE
@@ -160,7 +160,7 @@ sudo setcap cap_sys_time+ep ./build/NtpClock   # 或只授予这一项能力，�
 ```bash
 cd android
 echo "sdk.dir=/path/to/Android/Sdk" > local.properties     # Windows 例：sdk.dir=C\:\\Users\\you\\AppData\\Local\\Android\\Sdk
-./gradlew assembleDebug                                     # 产物 app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleDebug                                     # 产物 app/build/outputs/apk/debug/ClockSync-1.0-debug.apk
 ./gradlew installDebug                                      # 直接装到已连接的设备
 ```
 

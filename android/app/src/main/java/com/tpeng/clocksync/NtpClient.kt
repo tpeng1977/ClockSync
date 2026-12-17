@@ -1,4 +1,4 @@
-package com.example.ntpclock
+package com.tpeng.clocksync
 
 import java.net.DatagramPacket
 import java.net.DatagramSocket

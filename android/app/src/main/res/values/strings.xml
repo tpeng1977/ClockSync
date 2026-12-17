@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NTP Clock</string>
+    <string name="app_name">ClockSync</string>
 
     <!-- 主要文案：英文为默认（values），中文在 values-zh -->
     <string name="log_caption">AUTO-FOLLOW LOG</string>

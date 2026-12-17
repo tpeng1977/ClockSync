@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NTP 时钟</string>
+    <string name="app_name">ClockSync</string>
 
     <string name="log_caption">自动跟随记录</string>
     <string name="log_empty">暂无调整——勾选「自动跟随」后，每次改动补偿量都会列在这里。</string>

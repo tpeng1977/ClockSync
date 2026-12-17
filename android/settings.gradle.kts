@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NtpClockApp"
+rootProject.name = "ClockSync"
 include(":app")

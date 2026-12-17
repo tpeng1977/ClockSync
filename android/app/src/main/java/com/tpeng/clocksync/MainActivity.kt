@@ -1,4 +1,4 @@
-package com.example.ntpclock
+package com.tpeng.clocksync
 
 import android.app.Activity
 import android.app.AlertDialog
