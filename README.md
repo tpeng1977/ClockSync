@@ -164,7 +164,37 @@ echo "sdk.dir=/path/to/Android/Sdk" > local.properties     # Windows 例：sdk.d
 ./gradlew installDebug                                      # 直接装到已连接的设备
 ```
 
-也可以用 Android Studio 打开 `android/` 目录。最低支持 Android 5.0（API 21），targetSdk 34，只申请网络权限。工程刻意不依赖 AndroidX（`android.useAndroidX=false`），装出来只有几百 KB。
+也可以用 Android Studio 打开 `android/` 目录。最低支持 Android 5.0（API 21），targetSdk 34，只申请 `INTERNET` 一项权限（不需要位置、存储、设备信息）。工程刻意不依赖 AndroidX（`android.useAndroidX=false`），debug 包约 950 KB，release 包约 750 KB。
+
+### 发布签名
+
+`assembleDebug` 出来的包带的是 Android 调试证书，只能自己装，不能上架。要出可发布的包，先做一次自己的密钥（**下面两个文件都要备份，丢了就无法覆盖升级已安装的 App**）：
+
+```bash
+keytool -genkeypair -v -keystore ~/.clocksync/clocksync-release.jks \
+        -storetype PKCS12 -alias clocksync -keyalg RSA -keysize 4096 -validity 10000 \
+        -dname "CN=Your Name, O=ClockSync, C=CN"
+```
+
+然后在 `android/` 下新建 `keystore.properties`（已列进 `.gitignore`，永远不会被提交）：
+
+```properties
+storeFile=/home/you/.clocksync/clocksync-release.jks
+storePassword=你的密码
+keyAlias=clocksync
+keyPassword=你的密码
+```
+
+```bash
+cd android
+./gradlew assembleRelease      # 产物 app/build/outputs/apk/release/ClockSync-1.0-release.apk
+./gradlew installRelease
+
+# 核对签名确实生效
+apksigner verify --print-certs app/build/outputs/apk/release/ClockSync-1.0-release.apk
+```
+
+没有 `keystore.properties` 时 `assembleRelease` 仍可跑，只产出未签名的 `app-release-unsigned.apk`，方便 CI 里先编译再离线签名。Windows 上 `storeFile` 写绝对路径时用正斜杠，如 `C:/Users/you/.clocksync/clocksync-release.jks`。
 
 ## 使用说明
 

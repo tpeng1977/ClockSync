@@ -10,12 +10,13 @@
 ```bash
 echo "sdk.dir=/path/to/Android/Sdk" > local.properties
 ./gradlew assembleDebug      # 产物 app/build/outputs/apk/debug/ClockSync-1.0-debug.apk
+./gradlew assembleRelease    # 发布包 app/build/outputs/apk/release/ClockSync-1.0-release.apk（需 keystore.properties）
 ./gradlew installDebug       # 装到已连接设备
 ```
 
 JDK 17 + Android SDK（platform 34 / build-tools 34.0.0）。最低 Android 5.0，targetSdk 34，只申请网络权限。
 
-包名 com.tpeng.clocksync，应用名 ClockSync（中英文都是这个名字），产物文件名为 ClockSync-<版本>-<变体>.apk，和项目同名。
+包名 com.tpeng.clocksync，应用名 ClockSync（中英文都是这个名字），产物文件名为 ClockSync-<版本>-<变体>.apk，和项目同名。ssembleRelease 使用 ndroid/keystore.properties 里的私钥签名，该文件已被 .gitignore 排除，详见根 README「发布签名」。
 工程刻意不依赖 AndroidX（`android.useAndroidX=false`），APK 只有几百 KB。
 
 ## 参数
