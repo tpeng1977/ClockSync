@@ -163,7 +163,7 @@ MainWindow::MainWindow(QWidget *parent)
 void MainWindow::buildUi()
 {
     setWindowTitle(L("NTP 校时时钟"));
-    setMinimumSize(760, 660);
+    setMinimumWidth(760);
 
     setStyleSheet(QStringLiteral(R"(
         QWidget            { background:#0e1117; }
@@ -257,14 +257,14 @@ void MainWindow::buildUi()
     auto makeColumn = [central](QLabel **captionOut, QLabel **valueOut) {
         auto *column = new QVBoxLayout;
         column->setContentsMargins(0, 0, 0, 0);
-        column->setSpacing(1);
+        column->setSpacing(6);
 
         auto *cap = new QLabel(central);
         cap->setAlignment(Qt::AlignCenter);
         QFont capFont = cap->font();
         capFont.setPixelSize(10);
         cap->setFont(capFont);
-        cap->setStyleSheet(QStringLiteral("color:#5b6678;"));
+        cap->setStyleSheet(QStringLiteral("color:#71809a;"));
 
         auto *value = new QLabel(QStringLiteral("—"), central);
         value->setAlignment(Qt::AlignCenter);
@@ -420,6 +420,12 @@ void MainWindow::buildUi()
     root->addLayout(bottom);
 
     setCentralWidget(central);
+
+    // 窗口高度按内容实际需要给足：各平台默认字体（Windows Segoe UI / Linux DejaVu）
+    // 行高不同，写死 660 在 Linux 上会把三栏小字挤成两行贴在一起。
+    const int needH = qMax(660, minimumSizeHint().height());
+    setMinimumSize(760, needH);
+    resize(760, needH);
 }
 
 // 语言切换后把界面上的静态文案全部重刷一遍
