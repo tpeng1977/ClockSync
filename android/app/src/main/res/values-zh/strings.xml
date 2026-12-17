@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NTP 时钟</string>
+
+    <string name="log_caption">自动跟随记录</string>
+    <string name="log_empty">暂无调整——勾选「自动跟随」后，每次改动补偿量都会列在这里。</string>
+    <string name="cap_sys">系统时间（未补偿）</string>
+    <string name="cap_offset">补偿偏移</string>
+    <string name="cap_shown">显示时间（已补偿）</string>
+    <string name="cb_follow">自动跟随</string>
+    <string name="btn_measure">立即测量</string>
+    <string name="btn_force">强制对齐</string>
+
+    <string name="diff_prefix">与 NTP 时差    %1$s%2$s ms</string>
+    <string name="diff_unknown">与 NTP 时差    --</string>
+    <string name="diff_sub">%1$s   ·   %2$s 校准</string>
+    <string name="diff_sub_unknown">尚未校准</string>
+    <string name="word_slow">本机偏慢</string>
+    <string name="word_fast">本机偏快</string>
+    <string name="word_short_slow">慢</string>
+    <string name="word_short_fast">快</string>
+
+    <string name="status_measuring">正在测量与标准时间的时差 …</string>
+    <string name="status_idle">尚未测量</string>
+    <string name="status_fail">测量失败：%1$s</string>
+    <string name="status_rtt">往返 %1$s ms</string>
+    <string name="status_measured">%1$s 测量</string>
+    <string name="status_next_follow">%1$s 秒后再校</string>
+
+    <string name="follow_tolerance">容差内未调整（差 %1$s ms，阈值 %2$s ms）</string>
+    <string name="follow_note">跟随：本次调整 %1$s ms，剩余约 %2$s ms</string>
+    <string name="follow_log">%1$s   %2$s %3$s ms  →  %4$s ms   剩 %5$s</string>
+    <string name="first_adopt">%1$s   首次采用  %2$s ms</string>
+    <string name="log_cleared">%1$s   补偿已清零</string>
+    <string name="force_aligned_log">%1$s   强制对齐  →  %2$s ms</string>
+    <string name="force_note">已强制对齐到 %1$s ms</string>
+
+    <string name="force_title">对齐到标准时间</string>
+    <string name="force_message">本机比标准时间%1$s %2$s ms。\n往返时延 %3$s ms，能分辨的最小差距约 ±%4$s ms。\n\n补偿偏移将从 %5$s ms 改为 %6$s ms。\n注意：无 root，这只改本程序显示的时间，不动系统时钟。</string>
+    <string name="force_ok">对齐</string>
+    <string name="force_cancel">取消</string>
+
+    <string name="servers_hint">NTP 服务器：%1$s   ·   点此编辑</string>
+    <string name="servers_hint_more">NTP 服务器：%1$s 等 %2$d 台   ·   点此编辑</string>
+    <string name="servers_edit_title">NTP 服务器（逗号分隔，按序尝试）</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="footnote">无 root，无法改系统时间：这个偏移只作用于本程序显示的时钟。长按「补偿偏移」可清零。</string>
+
+    <string name="lang_other">EN</string>
+    <string name="lang_label">语言</string>
+    <string name="date_pattern">yyyy年M月d日 EEEE</string>
+</resources>

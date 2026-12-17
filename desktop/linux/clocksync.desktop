@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ClockSync
+Name[zh_CN]=校时时钟
+Comment=NTP clock with drift display and step sync
+Comment[zh_CN]=显示与 NTP 时差、可强行对齐的校时时钟
+Exec=NtpClock
+Icon=clocksync
+Terminal=false
+Categories=Utility;Clock;
+Keywords=clock;ntp;time;sync;

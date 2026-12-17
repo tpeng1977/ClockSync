@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0F14</color>
+    <color name="panel">#121821</color>
+    <color name="line">#1E2735</color>
+    <color name="textMain">#E6EDF6</color>
+    <color name="textBody">#9FB0C7</color>
+    <color name="textDim">#6F7D92</color>
+    <color name="accent">#43D17A</color>
+    <color name="warn">#F0B429</color>
+    <color name="bad">#EF5350</color>
+    <color name="clockCyan">#38BDF8</color>
+    <color name="icon_bg">#0B0F14</color>
+</resources>

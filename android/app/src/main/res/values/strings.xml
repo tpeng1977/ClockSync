@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NTP Clock</string>
+
+    <!-- 主要文案：英文为默认（values），中文在 values-zh -->
+    <string name="log_caption">AUTO-FOLLOW LOG</string>
+    <string name="log_empty">No adjustments yet — each nudge shows up here once auto-follow is on.</string>
+    <string name="cap_sys">System time</string>
+    <string name="cap_offset">Applied offset</string>
+    <string name="cap_shown">Displayed time</string>
+    <string name="cb_follow">Auto-follow</string>
+    <string name="btn_measure">Measure now</string>
+    <string name="btn_force">Force align</string>
+
+    <string name="diff_prefix">Offset from NTP    %1$s%2$s ms</string>
+    <string name="diff_unknown">Offset from NTP    --</string>
+    <string name="diff_sub">%1$s   ·   calibrated %2$s</string>
+    <string name="diff_sub_unknown">Not calibrated yet</string>
+    <string name="word_slow">clock slow</string>
+    <string name="word_fast">clock fast</string>
+    <string name="word_short_slow">slow</string>
+    <string name="word_short_fast">fast</string>
+
+    <string name="status_measuring">Measuring offset from standard time …</string>
+    <string name="status_idle">Not measured yet</string>
+    <string name="status_fail">Measurement failed: %1$s</string>
+    <string name="status_rtt">rtt %1$s ms</string>
+    <string name="status_measured">%1$s measured</string>
+    <string name="status_next_follow">next nudge in %1$s s</string>
+
+    <string name="follow_tolerance">Within tolerance, no change (off by %1$s ms, limit %2$s ms)</string>
+    <string name="follow_note">Follow: adjusted %1$s ms, about %2$s ms left</string>
+    <string name="follow_log">%1$s   %2$s by %3$s ms  →  %4$s ms   left %5$s</string>
+    <string name="first_adopt">%1$s   first reading adopted  %2$s ms</string>
+    <string name="log_cleared">%1$s   offset cleared</string>
+    <string name="force_aligned_log">%1$s   force aligned  →  %2$s ms</string>
+    <string name="force_note">Aligned to %1$s ms</string>
+
+    <string name="force_title">Align to standard time</string>
+    <string name="force_message">The local clock is %1$s by %2$s ms.\nRound trip %3$s ms, so the finest gap we can resolve is about ±%4$s ms.\n\nThe offset changes from %5$s ms to %6$s ms.\nNote: without root this only affects the time shown by this app, not the system clock.</string>
+    <string name="force_ok">Align</string>
+    <string name="force_cancel">Cancel</string>
+
+    <string name="servers_hint">NTP servers: %1$s   ·   tap to edit</string>
+    <string name="servers_hint_more">NTP servers: %1$s and %2$d more   ·   tap to edit</string>
+    <string name="servers_edit_title">NTP servers (comma separated)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="footnote">No root, so the system clock can\'t be changed: the offset only affects the clock drawn by this app. Long-press the offset to clear it.</string>
+
+    <string name="lang_other">中文</string>
+    <string name="lang_label">Language</string>
+    <string name="date_pattern">EEEE, MMMM d, yyyy</string>
+</resources>

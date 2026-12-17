@@ -1,0 +1,30 @@
+# 构建产物
+build/
+desktop/build/
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+.gradle/
+*.apk
+*.aab
+*.exe
+*.dll
+*.o
+*.obj
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Android Studio / IDE
+.idea/
+*.iml
+.vscode/
+*.user
+*.user.*
+
+# 系统
+.DS_Store
+Thumbs.db
